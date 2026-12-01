@@ -3,42 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trackmade – deine eigene Tracking-App</title>
-<meta name="description" content="Trackmade – deine eigene Tracking-App fürs iPhone.">
+<title>Trackmade – deine eigene Tracking-App fürs iPhone</title>
+<meta name="description" content="Trackmade: Wasser, Training, Gewohnheiten, Schlaf, Abos und alles andere – als Module, die du selbst baust. Kein Konto, keine Werbung, deine Daten bleiben auf deinem iPhone.">
+<meta name="theme-color" content="#C8F04B">
+<meta property="og:title" content="Trackmade – deine eigene Tracking-App fürs iPhone">
+<meta property="og:description" content="Trackmade: Wasser, Training, Gewohnheiten, Schlaf, Abos und alles andere – als Module, die du selbst baust. Kein Konto, keine Werbung, deine Daten bleiben auf deinem iPhone.">
+<meta property="og:image" content="https://trackmade.de/img/icon-1024.png">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 </head>
 <body>
-<header><div class="wrap">
-  <a class="brand" href=""><img src="img/icon.png" alt=""> Trackmade</a>
-  <a class="lang" href="en/">English</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="img/icon.png" alt="" width="34" height="34"> Trackmade</a>
+  <nav class="topnav"><a href="support.html">Support</a><a class="lang" href="en/" hreflang="en">English</a></nav>
 </div></header>
-<main class="wrap">
-<section class="hero">
-  <img class="icon" src="img/icon.png" alt="Trackmade-Icon">
-  <h1>Track, was dir wichtig ist.<br>Genau so, wie du willst.</h1>
-  <p>Wasser, Training, Gewohnheiten, Abos, To-dos, Essensplan – oder dein ganz eigenes Modul. Deine Widgets ergeben zusammen ein Bild von deinem Alltag.</p>
-  <a class="badge" href="https://testflight.apple.com/join/fju6zgPs">Jetzt in TestFlight testen</a>
-  <p class="platform">Kostenlos · vorher die App „TestFlight“ aus dem App Store laden<br>Nur für iPhone · iOS 27 oder neuer</p>
-</section>
-<section class="screen"><img src="img/screen-home.png" alt="Trackmade Startbildschirm mit Beispielmodulen"></section>
-<section class="features">
-  <div class="feature"><b><span class="dot"></span>Alles anpassbar</b><span>Fertige Vorlagen oder eigene Module aus Bausteinen. Du entscheidest, was du trackst.</span></div>
-  <div class="feature"><b><span class="dot"></span>Kurzbefehle</b><span>Wenn … dann …: Trackmade hakt ab, zählt mit und erinnert dich – automatisch, auch über Module hinweg.</span></div>
-  <div class="feature"><b><span class="dot"></span>Deine Größe, dein Platz</b><span>Bausteine und Widgets halten, ziehen und an der Ecke größer oder kleiner ziehen – alles rastet sauber ein.</span></div>
-  <div class="feature"><b><span class="dot"></span>Widgets überall</b><span>In der App und auf dem Home-Bildschirm, mit Knöpfen zum direkten Eintragen.</span></div>
-  <div class="feature"><b><span class="dot"></span>Deine Daten bleiben deine</b><span>Kein Konto, kein Server, keine Werbung. Alles bleibt auf deinem iPhone und, wenn du willst, in deiner iCloud.</span></div>
-  <div class="feature"><b><span class="dot"></span>Einmal kaufen</b><span>Kostenlos starten. Premium einmalig, ohne Abo, mit 7 Tagen gratis zum Testen.</span></div>
-</section>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div class="hero-text">
+    <h1>Track, was dir wichtig ist.<br>Genau so, wie du es willst.</h1>
+    <p class="lead">Wasser, Liegestütze, Schlaf, Abos, Lesen – oder etwas ganz Eigenes. Jedes Modul wird zu einer Kachel, und zusammen ergeben sie ein Bild von deinem Alltag.</p>
+    <a class="cta" href="https://testflight.apple.com/join/fju6zgPs">Jetzt in TestFlight testen</a>
+    <p class="note">Kostenlos. Vorher die App „TestFlight“ aus dem App Store laden.<br>Für iPhone mit iOS 27 oder neuer.</p>
+  </div>
+  <div class="hero-visual">
+    <div class="mosaic" aria-hidden="true"><div class="tile t1" style="--c:var(--blue)"><span class="glyph" aria-hidden="true">💧</span><b>1,25 l</b><span>Wasser heute</span></div><div class="tile t2" style="--c:var(--orange)"><span class="glyph" aria-hidden="true">💪</span><b>35 / 50</b><span>Liegestütze</span></div><div class="tile t3" style="--c:var(--green)"><span class="glyph" aria-hidden="true">🏃</span><b>1,7 km</b><span>Laufen</span></div><div class="tile t4" style="--c:var(--purple)"><span class="glyph" aria-hidden="true">🧘</span><b>5:00</b><span>Meditation</span></div><div class="tile t5" style="--c:var(--pink)"><span class="glyph" aria-hidden="true">🔥</span><b>12 Tage</b><span>Serie</span></div><div class="tile t6" style="--c:var(--teal)"><span class="glyph" aria-hidden="true">😴</span><b>7:40 h</b><span>Schlaf</span></div></div>
+    <img class="phone hero-phone" src="img/app/de-home.jpg" alt="Startbildschirm von Trackmade mit Kacheln für Wasser, Liegestütze, Laufen, To-dos, Lesen und Meditation" width="600" height="1300">
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>In drei Schritten zu deinem Modul</h2>
+  <p class="section-lead">Kein leeres Blatt: Der Bau-Begleiter fragt dich, was du festhalten willst, und baut daraus ein fertiges Modul. Unten wächst die Vorschau bei jeder Antwort mit.</p>
+  <ol class="steps"><li class="step"><div class="shot"><img class="phone " src="img/app/de-step1.jpg" alt="Erster Schritt: Vorschläge wie Liegestütze, Wasser, Zigaretten und Kaffee" width="600" height="1300" loading="lazy"></div><div class="step-text"><span class="num" aria-hidden="true">1</span><h3>Was genau?</h3><p>Tipp auf einen Vorschlag wie Liegestütze, Wasser oder Meditieren – oder gib einen eigenen Namen ein. Symbol, Farbe, Einheit und Knöpfe sind gleich passend gewählt.</p></div></li><li class="step"><div class="shot"><img class="phone " src="img/app/de-step3.jpg" alt="Ansichten zum Auswählen mit kleiner Vorschau" width="600" height="1300" loading="lazy"></div><div class="step-text"><span class="num" aria-hidden="true">2</span><h3>Was willst du sehen?</h3><p>Woche, Serie, Verlauf, Rekord, Kalender: Das Sinnvolle ist schon an. Jede Karte zeigt dir vorher, wie es aussieht.</p></div></li><li class="step"><div class="shot"><img class="phone " src="img/app/de-step5.jpg" alt="Gestaltung mit Startkachel, Farbe und Vorschau" width="600" height="1300" loading="lazy"></div><div class="step-text"><span class="num" aria-hidden="true">3</span><h3>Gestaltung – fertig.</h3><p>Startkachel, Farbe, Stil und Symbol wählen, „Modul anlegen“ tippen. Erinnerung, Notiz oder Foto kannst du jederzeit dazunehmen.</p></div></li></ol>
+</div></section>
+
+<section class="band alt"><div class="wrap split">
+  <div class="split-shot"><img class="phone " src="img/app/de-module.jpg" alt="Modulseite Liegestütze mit Zähler, Woche, Serie, Rekord und Diagramm" width="600" height="1300" loading="lazy"></div>
+  <div>
+    <h2>Alles an einem Ort</h2>
+    <p class="section-lead">Jedes Modul ist eine eigene Seite aus Bausteinen – so groß oder klein, wie du willst.</p>
+    <ul class="features"><li><h3>Fast 30 Bausteine</h3><p>Zähler, Abhaken, Ziel, Stoppuhr, Diagramm, Kalender, Kennzahl, Notiz, Fotos, Checkliste und mehr. Halten, ziehen, an der Ecke größer ziehen – alles rastet sauber ein.</p></li><li><h3>Automationen</h3><p>Wenn … dann …: Ziel erreicht → abhaken, 20 Uhr und noch nichts eingetragen → erinnern. Auch über Module hinweg.</p></li><li><h3>Apple Health</h3><p>Schritte, Schlaf, Puls, Gewicht, Blutdruck und viele weitere Werte zeigt Trackmade direkt an – nur gelesen, nichts verändert.</p></li><li><h3>Widgets</h3><p>Deine Kacheln auch auf dem Home-Bildschirm, mit Knöpfen zum Eintragen, ohne die App zu öffnen.</p></li><li><h3>Eigene Tabs</h3><p>Ordne Module in Bereiche wie Fitness, Arbeit oder Zuhause – jeder Tab mit eigenem Startbildschirm.</p></li><li><h3>Deine Gestaltung</h3><p>Themen wie Schnee oder Polarlicht, eigene Hintergründe, eigene Farben und App-Icons.</p></li></ul>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap split reverse">
+  <div>
+    <h2>Oder fertig aus der Bibliothek</h2>
+    <p class="section-lead">Zwanzig Vorlagen von Fitness-Tagebuch über Abos bis Urlaub – jede mit echter Vorschau, mit einem Tipp hinzugefügt. Jeden Tag gibt es neue Empfehlungen.</p>
+  </div>
+  <div class="split-shot"><img class="phone " src="img/app/de-library.jpg" alt="Bibliothek mit Filter, Empfehlung Fitness-Tagebuch und weiteren Vorlagen" width="600" height="1300" loading="lazy"></div>
+</div></section>
+
+<section class="band privacy"><div class="wrap">
+  <h2>Deine Daten bleiben deine.</h2>
+  <p>Kein Konto, kein Server, keine Werbung, kein Tracking. Alles bleibt auf deinem iPhone – und, wenn du willst, in deiner eigenen iCloud.</p>
+  <a class="text-link" href="datenschutz.html">Datenschutzerklärung lesen</a>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Kostenlos starten</h2>
+  <div class="plans"><div class="plan free"><h3>Kostenlos</h3><ul><li>4 Module</li><li>Alle Bausteine und Vorlagen</li><li>Automationen und Erinnerungen</li><li>Apple Health und Widgets</li><li>iCloud-Sicherung</li></ul></div><div class="plan premium"><h3>Premium – einmal kaufen</h3><ul><li>Unbegrenzt Module</li><li>Bis zu 4 eigene Tabs</li><li>Themen wie Schnee und Polarlicht</li><li>12 App-Icons</li><li>Kein Abo, 7 Tage gratis testen</li></ul></div></div>
+</div></section>
+
+<section class="band end"><div class="wrap">
+  <img class="end-icon" src="img/icon-1024.png" alt="" width="96" height="96" loading="lazy">
+  <h2>Bau dir deine App.</h2>
+  <a class="cta" href="https://testflight.apple.com/join/fju6zgPs">Jetzt in TestFlight testen</a>
+</div></section>
 </main>
 <footer><div class="wrap">
   <span>© 2026 Trackmade</span>
-  <nav>
-    <a href="support.html">Support</a>
-    <a href="datenschutz.html">Datenschutz</a>
-    <a href="impressum.html">Impressum</a>
-  </nav>
+  <nav><a href="support.html">Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
 </div></footer>
 </body>
 </html>
